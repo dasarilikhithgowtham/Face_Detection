@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+.venv311/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Large dataset & extracted feature binaries (exceed GitHub 100 MB limit)
+dataset/raw/
+dataset/processed/
+features/
+
+# Large classical ML pickle models (>275 MB each)
+models/*.pkl
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/

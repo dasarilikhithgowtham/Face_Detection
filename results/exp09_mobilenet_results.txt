@@ -1,0 +1,30 @@
+EXP-09: MobileNetV2 Transfer Learning
+Pretrained weights: ImageNet
+Input size: 96x96 RGB
+Backbone: Frozen
+Validation Accuracy: 52.49%
+Training Time: 619.94 seconds
+
+Classification Report:
+              precision    recall  f1-score   support
+
+       Angry       0.37      0.43      0.40       467
+     Disgust       0.77      0.18      0.29        56
+        Fear       0.46      0.32      0.38       496
+       Happy       0.60      0.76      0.67       895
+         Sad       0.49      0.37      0.42       653
+    Surprise       0.68      0.72      0.70       415
+     Neutral       0.47      0.49      0.48       607
+
+    accuracy                           0.52      3589
+   macro avg       0.55      0.47      0.48      3589
+weighted avg       0.52      0.52      0.51      3589
+
+Confusion Matrix:
+[[203   1  33  93  52  18  67]
+ [ 25  10   3   8   4   2   4]
+ [ 75   1 158  65  87  52  58]
+ [ 44   0  30 678  41  26  76]
+ [110   1  56 120 239  19 108]
+ [ 25   0  25  38   8 298  21]
+ [ 60   0  39 133  54  23 298]]
